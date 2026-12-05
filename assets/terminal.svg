@@ -1,0 +1,104 @@
+<!-- SVG canvas and coordinate system -->
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="850"
+     height="220"
+     viewBox="0 0 850 220">
+
+  <!-- Typing animation definitions -->
+<defs>
+
+  <clipPath id="commandClip">
+    <rect x="25" y="60" width="0" height="30">
+      <animate attributeName="width"
+               from="0" to="87"
+               begin="0.5s" dur="0.8s"
+               calcMode="discrete"
+               fill="freeze"
+               values="0;11;22;33;44;55;66;77;87"/>
+    </rect>
+  </clipPath>
+
+  <clipPath id="introClip">
+    <rect x="25" y="95" width="0" height="30">
+      <animate attributeName="width"
+               from="0" to="200"
+               begin="1.6s" dur="1.8s"
+               fill="freeze"/>
+    </rect>
+  </clipPath>
+
+  <clipPath id="interestClip">
+    <rect x="25" y="125" width="0" height="30">
+      <animate attributeName="width"
+               from="0" to="550"
+               begin="3.7s" dur="5s"
+               fill="freeze"/>
+    </rect>
+  </clipPath>
+
+</defs>
+<!-- Terminal background and rounded corners -->
+  <rect width="850"
+        height="220"
+        rx="12"
+        fill="#1E293B"/>
+
+<!-- Title bar separator -->
+<line x1="0" y1="45"
+      x2="850" y2="45"
+      stroke="#374151"
+      stroke-width="1"/>
+
+<!-- Window control buttons -->
+<circle cx="22" cy="23" r="6" fill="#EF4444"/>
+<circle cx="42" cy="23" r="6" fill="#EAB308"/>
+<circle cx="62" cy="23" r="6" fill="#22C55E"/>
+
+<!-- Terminal window title -->
+<text x="425" y="28"
+      font-family="monospace"
+      font-size="14"
+      text-anchor="middle"
+      fill="#9CA3AF">CodeJou — Terminal</text>
+
+<!-- Terminal text and typography -->
+<g font-family="monospace" font-size="18">
+
+<!-- Terminal command -->
+<text x="25" y="80" fill="#06B6D4"
+      clip-path="url(#commandClip)">$ whoami</text>
+
+<!-- Personal introduction -->
+<text x="25" y="115" fill="#F9FAFB"
+      clip-path="url(#introClip)">Hello, I'm Hannah.</text>
+
+<!-- Technical interests -->
+<text x="25" y="145" fill="#F9FAFB"
+      clip-path="url(#interestClip)">Exploring computer science, from hardware to code.</text>
+  
+<!-- Terminal prompt and blinking cursor -->
+<g opacity="0">
+
+<set attributeName="opacity"
+       to="1"
+       begin="8.7s"
+       fill="freeze"/>
+
+<text x="25" y="185"
+       fill="#06B6D4">$</text>
+
+<rect x="47" y="169"
+     width="11" height="20"
+     fill="#8B5CF6">
+
+<animate attributeName="opacity"
+         values="1;0"
+         begin="8.7s"
+         dur="1s"
+         calcMode="discrete"
+         repeatCount="indefinite"/>
+
+  </rect>
+      </g>
+        </g>
+</svg>
