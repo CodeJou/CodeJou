@@ -1,4 +1,4 @@
-# CodeJou
+<img src="assets/terminal.svg" alt="CodeJou Terminal" width="100%">
 
 I'm Hannah, born in 1989, and I'm teaching myself computer science.
 I'm curious about how computers work, from hardware and operating systems to programming.
