@@ -12,7 +12,7 @@ I enjoy experimenting, understanding technical concepts, and documenting what I 
 
 *JUN 2026 · Programming*
 
-Developed an interactive Java console application with user input validation and error handling.
+--> *Developed an interactive Java console application with user input validation and error handling.*
 
 <br>
 
@@ -20,8 +20,8 @@ Developed an interactive Java console application with user input validation and
 
 *SEP 2026 · Hardware*
 
-Disassembled two laptops and salvaged key components for storage. 
-Explored ThinkPad hardware and assembled a Raspberry Pi 5 with active cooling.
+--> *Disassembled two laptops and salvaged key components for storage.* 
+<br>--> *Explored ThinkPad hardware and assembled a Raspberry Pi 5 with active cooling.*
 
 <br>
 
@@ -29,7 +29,7 @@ Explored ThinkPad hardware and assembled a Raspberry Pi 5 with active cooling.
 
 *NOV 2026 · Linux & Systems*
 
-Designed a custom Arch Linux installation with UEFI, systemd-boot, LUKS2 encryption, Btrfs, and two Linux kernels.
+--> *Designed a custom Arch Linux installation with UEFI, systemd-boot, LUKS2 encryption, Btrfs, and two Linux kernels.*
 
 <br>
 
@@ -43,7 +43,7 @@ Designed a custom Arch Linux installation with UEFI, systemd-boot, LUKS2 encrypt
 
 *Programming · Java | In Progress*
 
-Developing a Java-based fitness application, applying algorithms, methods, and arrays to organize and process data.
+--> *Developing a Java-based fitness application, applying algorithms, methods, and arrays to organize and process data.*
 
 <br>
 
@@ -51,7 +51,7 @@ Developing a Java-based fitness application, applying algorithms, methods, and a
 
 *Linux & Systems | In Progress*
 
-Manually installing and configuring Arch Linux on a Lenovo ThinkPad, using UEFI, systemd-boot, LUKS2 encryption, Btrfs, and two Linux kernels.
+--> *Manually installing and configuring Arch Linux on a Lenovo ThinkPad, using UEFI, systemd-boot, LUKS2 encryption, Btrfs, and two Linux kernels.*
 
 <br>
 
@@ -59,7 +59,7 @@ Manually installing and configuring Arch Linux on a Lenovo ThinkPad, using UEFI,
 
 *Hardware | In Progress*
 
-Assembled a Raspberry Pi 5 with active cooling. Preparing to explore interactive electronics, programmable circuits, displays, and hands-on hardware experiments.
+--> *Assembled a Raspberry Pi 5 with active cooling. Preparing to explore interactive electronics, programmable circuits, displays, and hands-on hardware experiments.*
 
 <br>
 
@@ -71,13 +71,13 @@ Assembled a Raspberry Pi 5 with active cooling. Preparing to explore interactive
 
 **Arch Linux & System Configuration**
 
-Building and configuring a custom Arch Linux system on my ThinkPad.
+--> *Building and configuring a custom Arch Linux system on my ThinkPad.*
 
 <br>
 
 **Raspberry Pi 5 Electronics Lab**
 
-Setting up a hands-on electronics lab for future hardware and programming experiments.
+--> *Setting up a hands-on electronics lab for future hardware and programming experiments.*
 
 <br>
 
@@ -87,19 +87,19 @@ Setting up a hands-on electronics lab for future hardware and programming experi
 
 **Music Programming with Sonic Pi**
 
-Planning to explore live coding and create music through programming.
+--> *Planning to explore live coding and create music through programming.*
 
 <br>
 
 **Exploring Linux Further**
 
-Planning to deepen my understanding of Linux through system configuration and hands-on experimentation.
+--> *Planning to deepen my understanding of Linux through system configuration and hands-on experimentation.*
 
 <br>
 
 **Building a Personal Home Server**
 
-Planning to repurpose existing hardware to build, install, and configure a simple home server for personal use.
+--> *Planning to repurpose existing hardware to build, install, and configure a simple home server for personal use.*
 
 <br>
 
@@ -109,25 +109,25 @@ Planning to repurpose existing hardware to build, install, and configure a simpl
 
 **Understanding Computer Systems**
 
-Developing a deeper understanding of how hardware, operating systems, and software work together.
+--> *Developing a deeper understanding of how hardware, operating systems, and software work together.*
 
 <br>
 
 **Software Development**
 
-Building the skills to independently design, develop, and improve more complex applications.
+--> *Building the skills to independently design, develop, and improve more complex applications.*
 
 <br>
 
 **Hardware & Electronics**
 
-Creating projects that combine programming, electronic components, and hands-on hardware experimentation.
+--> *Creating projects that combine programming, electronic components, and hands-on hardware experimentation.*
 
 <br>
 
 **Creative Coding**
 
-Exploring programming as a creative tool for music, interactive applications, and new ideas.
+--> *Exploring programming as a creative tool for music, interactive applications, and new ideas.*
 
 <br>
 
