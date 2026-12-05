@@ -1,104 +1,227 @@
-<!-- SVG canvas and coordinate system -->
+
 <svg xmlns="http://www.w3.org/2000/svg"
      width="850"
-     height="220"
-     viewBox="0 0 850 220">
+     height="350"
+     viewBox="0 0 850 350">
 
-  <!-- Typing animation definitions -->
-<defs>
+  <!-- ========================================= -->
+  <!-- 1. Animationsdefinitionen                 -->
+  <!-- ========================================= -->
 
-  <clipPath id="commandClip">
-    <rect x="25" y="60" width="0" height="30">
-      <animate attributeName="width"
-               from="0" to="87"
-               begin="0.5s" dur="0.8s"
-               calcMode="discrete"
-               fill="freeze"
-               values="0;11;22;33;44;55;66;77;87"/>
-    </rect>
-  </clipPath>
+  <defs>
 
-  <clipPath id="introClip">
-    <rect x="25" y="95" width="0" height="30">
-      <animate attributeName="width"
-               from="0" to="200"
-               begin="1.6s" dur="1.8s"
-               fill="freeze"/>
-    </rect>
-  </clipPath>
+    <!-- Schreibanimation des ersten Befehls: whoami -->
+    <clipPath id="commandClip">
+      <rect x="25" y="60" width="0" height="30">
+        <animate
+          attributeName="width"
+          begin="0.5s"
+          dur="0.8s"
+          calcMode="discrete"
+          values="0;11;22;33;44;55;66;77;88;100"
+          fill="freeze"/>
+      </rect>
+    </clipPath>
 
-  <clipPath id="interestClip">
-    <rect x="25" y="125" width="0" height="30">
-      <animate attributeName="width"
-               from="0" to="550"
-               begin="3.7s" dur="5s"
-               fill="freeze"/>
-    </rect>
-  </clipPath>
+    <!-- Animation der persönlichen Begrüßung -->
+    <clipPath id="introClip">
+      <rect x="25" y="95" width="0" height="30">
+        <animate
+          attributeName="width"
+          begin="1.6s"
+          dur="1.8s"
+          from="0"
+          to="220"
+          fill="freeze"/>
+      </rect>
+    </clipPath>
 
-</defs>
-<!-- Terminal background and rounded corners -->
-  <rect width="850"
-        height="220"
-        rx="12"
-        fill="#1E293B"/>
+    <!-- Animation der technischen Interessen -->
+    <clipPath id="interestClip">
+      <rect x="25" y="125" width="0" height="30">
+        <animate
+          attributeName="width"
+          begin="3.7s"
+          dur="5s"
+          from="0"
+          to="600"
+          fill="freeze"/>
+      </rect>
+    </clipPath>
 
-<!-- Title bar separator -->
-<line x1="0" y1="45"
-      x2="850" y2="45"
-      stroke="#374151"
-      stroke-width="1"/>
+    <!-- Schreibanimation des zweiten Befehls: cat about_me.txt -->
+    <clipPath id="aboutClip">
+      <rect x="25" y="170" width="0" height="30">
+        <animate
+          attributeName="width"
+          begin="9s"
+          dur="1.8s"
+          calcMode="discrete"
+          values="0;11;22;33;44;55;66;77;88;99;110;121;132;143;154;165;176;187;198;210"
+          fill="freeze"/>
+      </rect>
+    </clipPath>
 
-<!-- Window control buttons -->
-<circle cx="22" cy="23" r="6" fill="#EF4444"/>
-<circle cx="42" cy="23" r="6" fill="#EAB308"/>
-<circle cx="62" cy="23" r="6" fill="#22C55E"/>
+  </defs>
 
-<!-- Terminal window title -->
-<text x="425" y="28"
-      font-family="monospace"
-      font-size="14"
-      text-anchor="middle"
-      fill="#9CA3AF">CodeJou — Terminal</text>
 
-<!-- Terminal text and typography -->
-<g font-family="monospace" font-size="18">
+  <!-- ========================================= -->
+  <!-- 2. Grafischer Aufbau des Terminal-Fensters -->
+  <!-- ========================================= -->
 
-<!-- Terminal command -->
-<text x="25" y="80" fill="#06B6D4"
+  <!-- Hintergrund mit abgerundeten Ecken -->
+  <rect
+    width="850"
+    height="350"
+    rx="12"
+    fill="#1E293B"/>
+
+  <!-- Horizontale Trennlinie unter der Titelleiste -->
+  <line
+    x1="0"
+    y1="45"
+    x2="850"
+    y2="45"
+    stroke="#374151"
+    stroke-width="1"/>
+
+  <!-- Farbige Schaltflächen des Terminal-Fensters -->
+  <circle cx="22" cy="23" r="6" fill="#EF4444"/>
+  <circle cx="42" cy="23" r="6" fill="#EAB308"/>
+  <circle cx="62" cy="23" r="6" fill="#22C55E"/>
+
+  <!-- Zentrierter Fenstertitel -->
+  <text
+    x="425"
+    y="28"
+    font-family="monospace"
+    font-size="14"
+    text-anchor="middle"
+    fill="#9CA3AF">CodeJou – Terminal</text>
+
+
+  <!-- ========================================= -->
+  <!-- 3. Terminal-Inhalt und kurze Vorstellung  -->
+  <!-- ========================================= -->
+
+  <!-- Gemeinsame Schriftart und Schriftgröße -->
+  <g font-family="monospace" font-size="18">
+
+    <!-- Erster Terminal-Befehl -->
+    <text
+      x="25"
+      y="80"
+      fill="#06B6D4"
       clip-path="url(#commandClip)">$ whoami</text>
 
-<!-- Personal introduction -->
-<text x="25" y="115" fill="#F9FAFB"
+    <!-- Persönliche Begrüßung -->
+    <text
+      x="25"
+      y="115"
+      fill="#F9FAFB"
       clip-path="url(#introClip)">Hello, I'm Hannah.</text>
 
-<!-- Technical interests -->
-<text x="25" y="145" fill="#F9FAFB"
+    <!-- Kurze Beschreibung der technischen Interessen -->
+    <text
+      x="25"
+      y="145"
+      fill="#F9FAFB"
       clip-path="url(#interestClip)">Exploring computer science, from hardware to code.</text>
-  
-<!-- Terminal prompt and blinking cursor -->
-<g opacity="0">
 
-<set attributeName="opacity"
-       to="1"
-       begin="8.7s"
-       fill="freeze"/>
 
-<text x="25" y="185"
-       fill="#06B6D4">$</text>
+    <!-- ======================================= -->
+    <!-- 4. Ausführliche persönliche Vorstellung  -->
+    <!-- ======================================= -->
 
-<rect x="47" y="169"
-     width="11" height="20"
-     fill="#8B5CF6">
+    <!-- Zweiter Terminal-Befehl zum simulierten Auslesen einer Textdatei -->
+    <text
+      x="25"
+      y="190"
+      fill="#06B6D4"
+      clip-path="url(#aboutClip)">$ cat about_me.txt</text>
 
-<animate attributeName="opacity"
-         values="1;0"
-         begin="8.7s"
-         dur="1s"
-         calcMode="discrete"
-         repeatCount="indefinite"/>
+    <!-- Persönlicher Hintergrund: erscheint nach 11 Sekunden -->
+    <text
+      x="25"
+      y="225"
+      fill="#F9FAFB"
+      opacity="0">Born in 1989. Teaching myself computer science.
+      <set
+        attributeName="opacity"
+        to="1"
+        begin="11s"
+        fill="freeze"/>
+    </text>
 
-  </rect>
-      </g>
-        </g>
+    <!-- Technische Interessen: erscheinen nach 11,5 Sekunden -->
+    <text
+      x="25"
+      y="255"
+      fill="#F9FAFB"
+      opacity="0">Curious about hardware, operating systems and programming.
+      <set
+        attributeName="opacity"
+        to="1"
+        begin="11.5s"
+        fill="freeze"/>
+    </text>
+
+    <!-- Persönliche Lernphilosophie: erscheint nach 12 Sekunden -->
+    <text
+      x="25"
+      y="285"
+      fill="#F9FAFB"
+      opacity="0">I enjoy experimenting, learning and documenting my progress.
+      <set
+        attributeName="opacity"
+        to="1"
+        begin="12s"
+        fill="freeze"/>
+    </text>
+
+
+    <!-- ======================================= -->
+    <!-- 5. Abschließende Eingabeaufforderung    -->
+    <!--    und dauerhaft blinkender Cursor     -->
+    <!-- ======================================= -->
+
+    <!-- Gruppe ist zu Beginn vollständig unsichtbar -->
+    <g opacity="0">
+
+      <!-- Gruppe nach 12,5 Sekunden dauerhaft sichtbar machen -->
+      <set
+        attributeName="opacity"
+        to="1"
+        begin="12.5s"
+        fill="freeze"/>
+
+      <!-- Dollarzeichen als Eingabeaufforderung -->
+      <text
+        x="25"
+        y="325"
+        fill="#06B6D4">$</text>
+
+      <!-- Violetter rechteckiger Cursor -->
+      <rect
+        x="47"
+        y="309"
+        width="11"
+        height="20"
+        fill="#8B5CF6">
+
+        <!-- Dauerhafte Blinkanimation durch Wechsel der Sichtbarkeit -->
+        <animate
+          attributeName="opacity"
+          values="1;0"
+          calcMode="discrete"
+          begin="12.5s"
+          dur="1s"
+          repeatCount="indefinite"/>
+
+      </rect>
+
+    </g>
+
+  </g>
+
 </svg>
