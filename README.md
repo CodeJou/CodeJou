@@ -35,7 +35,20 @@ I enjoy experimenting, understanding technical concepts, and documenting what I 
 
 ## Tech Stack & Tools
 
+Languages & Development
 
+<img src="assets/icons/java.svg" alt="Java" width="48"> <img src="assets/icons/eclipse.svg" alt="Eclipse" width="48">
+
+Systems & Operating Systems
+
+<img src="assets/icons/linux.svg" alt="Linux" width="48"> <img src="assets/icons/arch-linux.svg" alt="Arch Linux" width="48">
+
+Tools & Platforms
+
+<img src="assets/icons/git.svg" alt="Git" width="48"> <img src="assets/icons/git-hub.svg" alt="GitHub" width="48">
+<img src="assets/icons/raspberry-pi.svg" alt="Raspberry Pi" width="48"> <img src="assets/icons/fl-studio.png" alt="FL Studio" height="48">
+
+<br>
 
 ## Labs & Experiments
 
