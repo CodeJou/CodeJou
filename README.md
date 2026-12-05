@@ -1,4 +1,6 @@
-<img src="assets/terminal.svg" alt="CodeJou Terminal" width="100%">
+<img src="assets/terminal.svg"
+     alt="Hello, I'm Hannah. Born in 1989. Teaching myself computer science. Curious about hardware, operating systems and programming. I enjoy experimenting, learning and documenting my progress."
+     width="100%">
 
 
 
