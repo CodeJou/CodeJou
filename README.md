@@ -55,8 +55,6 @@ Tools & Platforms
 
 <br>
 
----
-
 ## Technical Glossary
 
 A continuously growing collection of technical terms, documenting my learning journey through computer systems, Linux, and software development.
