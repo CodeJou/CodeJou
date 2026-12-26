@@ -56,8 +56,16 @@ Tools & Platforms
 <br>
 
 ---
-**Linus Torvalds once said:**
 
-*"I'm not claiming to be deep, I'm claiming to do it for fun."*
+## Technical Glossary
 
-And that's pretty much how I approach computer science. The more I learn, the more I realize how much I don't know. I'll probably never explore it all, but figuring things out and having fun along the way is what makes the journey worthwhile.
+A continuously growing collection of technical terms, documenting my learning journey through computer systems, Linux, and software development.
+Every day, I add technical terms that I encounter during my hands-on work, connecting practical experience with theoretical knowledge.
+The counter is growing painfully slowly, but one day I'll look at it and think: "Wow, I actually did that."
+
+<br>
+
+[![Glossary Counter](https://raw.githubusercontent.com/CodeJou/glossary/main/assets/counter.svg)](https://github.com/CodeJou/glossary)
+
+
+
